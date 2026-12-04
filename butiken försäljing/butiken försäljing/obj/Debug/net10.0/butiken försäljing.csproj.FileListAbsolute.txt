@@ -1,0 +1,14 @@
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\bin\Debug\net10.0\butiken försäljing.exe
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\bin\Debug\net10.0\butiken försäljing.deps.json
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\bin\Debug\net10.0\butiken försäljing.runtimeconfig.json
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\bin\Debug\net10.0\butiken försäljing.dll
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\bin\Debug\net10.0\butiken försäljing.pdb
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\butiken försäljing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\butiken försäljing.AssemblyInfoInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\butiken försäljing.AssemblyInfo.cs
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\butiken försäljing.csproj.CoreCompileInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\butiken försäljing.dll
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\refint\butiken försäljing.dll
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\butiken försäljing.pdb
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\butiken försäljing.genruntimeconfig.cache
+C:\Users\moal09001\Downloads\aray inlämning\butiken försäljing\butiken försäljing\obj\Debug\net10.0\ref\butiken försäljing.dll

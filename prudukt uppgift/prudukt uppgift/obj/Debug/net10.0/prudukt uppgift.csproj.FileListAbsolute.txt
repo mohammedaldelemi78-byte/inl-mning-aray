@@ -1,0 +1,14 @@
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\bin\Debug\net10.0\prudukt uppgift.exe
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\bin\Debug\net10.0\prudukt uppgift.deps.json
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\bin\Debug\net10.0\prudukt uppgift.runtimeconfig.json
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\bin\Debug\net10.0\prudukt uppgift.dll
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\bin\Debug\net10.0\prudukt uppgift.pdb
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\prudukt uppgift.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\prudukt uppgift.AssemblyInfoInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\prudukt uppgift.AssemblyInfo.cs
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\prudukt uppgift.csproj.CoreCompileInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\prudukt uppgift.dll
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\refint\prudukt uppgift.dll
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\prudukt uppgift.pdb
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\prudukt uppgift.genruntimeconfig.cache
+C:\Users\moal09001\Downloads\aray inlämning\prudukt uppgift\prudukt uppgift\obj\Debug\net10.0\ref\prudukt uppgift.dll

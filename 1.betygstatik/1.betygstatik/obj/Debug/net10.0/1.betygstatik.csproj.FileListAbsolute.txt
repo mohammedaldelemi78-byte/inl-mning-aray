@@ -1,0 +1,14 @@
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\1.betygstatik.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\1.betygstatik.AssemblyInfoInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\1.betygstatik.AssemblyInfo.cs
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\1.betygstatik.csproj.CoreCompileInputs.cache
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\bin\Debug\net10.0\1.betygstatik.exe
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\bin\Debug\net10.0\1.betygstatik.deps.json
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\bin\Debug\net10.0\1.betygstatik.runtimeconfig.json
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\bin\Debug\net10.0\1.betygstatik.dll
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\bin\Debug\net10.0\1.betygstatik.pdb
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\1.betygstatik.dll
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\refint\1.betygstatik.dll
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\1.betygstatik.pdb
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\1.betygstatik.genruntimeconfig.cache
+C:\Users\moal09001\Downloads\aray inlämning\1.betygstatik\1.betygstatik\obj\Debug\net10.0\ref\1.betygstatik.dll

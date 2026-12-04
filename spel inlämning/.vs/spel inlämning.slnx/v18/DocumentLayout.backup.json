@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moal09001\\Downloads\\aray inl\u00E4mning\\spel inl\u00E4mning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0927769E-3F03-44C4-92F5-6B9F1A0E83EE}|spel inl\u00E4mning\\spel inl\u00E4mning.csproj|c:\\users\\moal09001\\downloads\\aray inl\u00E4mning\\spel inl\u00E4mning\\spel inl\u00E4mning\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0927769E-3F03-44C4-92F5-6B9F1A0E83EE}|spel inl\u00E4mning\\spel inl\u00E4mning.csproj|solutionrelative:spel inl\u00E4mning\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\moal09001\\Downloads\\aray inl\u00E4mning\\spel inl\u00E4mning\\spel inl\u00E4mning\\Program.cs",
+              "RelativeDocumentMoniker": "spel inl\u00E4mning\\Program.cs",
+              "ToolTip": "C:\\Users\\moal09001\\Downloads\\aray inl\u00E4mning\\spel inl\u00E4mning\\spel inl\u00E4mning\\Program.cs",
+              "RelativeToolTip": "spel inl\u00E4mning\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:07:02.546Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
